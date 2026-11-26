@@ -6,7 +6,7 @@
 
 ### Paul Gravette
 
-**Entrepreneur ($3+ billion in sales from personally owned companies) | Private Equity | Family Office | Philanthropy**
+**Entrepreneur | Private Equity | Family Office | Philanthropy**
 
 > **New: [The Builders — Walter Isaacson x Elon Musk](https://www.paulgravette.com/the-builders-elon-musk?utm_source=github&utm_medium=profile)**. What one of the great biographers learned about how builders actually work.
 
