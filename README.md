@@ -43,11 +43,11 @@ Start with the kit if you own P&L or a portfolio company. Use the playbook for w
 ### Latest from the site
 
 <!--POSTS:START-->
+- ["Thank You" Is the Best Investment I Know](https://www.paulgravette.com/lifestyle/thank-you-is-the-best-investment-i-know?utm_source=github&utm_medium=profile)
 - [SpaceX Is One Step Closer to Becoming Your Phone Carrier](https://www.paulgravette.com/business/spacex-is-one-step-closer-to-becoming-your-phone-carrier?utm_source=github&utm_medium=profile)
 - [The FDA Just Added a Vision Warning to GLP-1 Labels. Here's How to Read It.](https://www.paulgravette.com/lifestyle/the-fda-just-added-a-vision-warning-to-glp-1-labels-heres-how-to-read-it?utm_source=github&utm_medium=profile)
 - [Cove Soda: Born at a farmers market. It started in a cove, a real one, and with their mom, who gave it the name.](https://www.paulgravette.com/business/cove-soda-founders-farmers-market-story?utm_source=github&utm_medium=profile)
 - [The human edge: creativity and relationships](https://www.paulgravette.com/ai-insights/human-edge-creativity-relationships?utm_source=github&utm_medium=profile)
-- [The Skills Gap That Stopped Your Idea Is Gone](https://www.paulgravette.com/business/golden-age-01-skills-gap-is-gone?utm_source=github&utm_medium=profile)
 <!--POSTS:END-->
 
 **[Get updates at paulgravette.com →](https://www.paulgravette.com/?utm_source=github&utm_medium=profile)** — operator and investor notes from [paulgravette.com](https://www.paulgravette.com/?utm_source=github&utm_medium=profile), not spam.
